@@ -1,0 +1,77 @@
+{
+  "heading": "SE6_Diary Entry",
+  "topics": [
+    {
+      "heading": "Diary Entry",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Complete the sentence using the most appropriate word or idiom from the list.<br><b> After the funding was withdrawn, the community library __________ for years, slowly losing visitors and resources despite repeated appeals.</b>"
+    ],
+    "options": [
+      { "text": "Tranquillity" },
+      { "text": "Languished" },
+      { "text": "Indispensable" },
+      { "text": "Make short work of something" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "What is the meaning of the word \"Tranquillity\"?"
+    ],
+    "options": [
+      { "text": "A state of calm, peace, and quiet" },
+      { "text": "A situation that requires great effort" },
+      { "text": "A condition of being absolutely necessary" },
+      { "text": "A prolonged period of struggle or hardship" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Complete the sentence using the correct idiom from the list.<br><b> With three assignments due and very little time left, the students knew they __________ before the end of the week.</b>"
+    ],
+    "options": [
+      { "text": "Made short work of something" },
+      { "text": "Had their work cut out for them" },
+      { "text": "Languished" },
+      { "text": "Reached tranquillity" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "What does the idiom \"Make short work of something\" mean?"
+    ],
+    "options": [
+      { "text": "To struggle with a task for a long time" },
+      { "text": "To ignore an important responsibility" },
+      { "text": "To complete a task quickly and efficiently" },
+      { "text": "To feel calm and peaceful while working" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Complete the sentence using the most appropriate word from the list.<br><b> Trust is __________ in any successful team, as progress becomes impossible without it.</b>"
+    ],
+    "options": [
+      { "text": "Languished" },
+      { "text": "Tranquillity" },
+      { "text": "Indispensable" },
+      { "text": "Have your work cut out for you" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
